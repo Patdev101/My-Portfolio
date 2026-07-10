@@ -70,7 +70,7 @@
                     A passionate Computer Science student from the Philippines who loves building beautiful, modern, and responsive websites with clean UI and smooth user experiences.
                 </p>
                 <div class="hero-buttons">
-                    <a href="Jhon_Patrick_Capinuyan_Harvard_CV.pdf" class="btn btn-primary" download>Download CV</a>
+                    <a href="Jhon_Patrick_Capinuyan_Resume.pdf" class="btn btn-primary" download>Download CV</a>
                     <a href="#projects" class="btn btn-secondary" data-target="projects">Explore My Work →</a>
                 </div>
                 <div class="hero-social">
@@ -88,30 +88,22 @@
 
             <!-- ===== PREMIUM RIGHT SIDE HERO - LARGER PHOTO ===== -->
             <div class="hero-right">
-                <!-- Abstract Geometric Decorations -->
                 <div class="geo-circle geo-1"></div>
                 <div class="geo-circle geo-2"></div>
                 <div class="geo-line geo-line-1"></div>
                 <div class="geo-line geo-line-2"></div>
                 <div class="geo-line geo-line-3"></div>
-                
-                <!-- Dot Grid Pattern -->
                 <div class="dot-grid"></div>
 
                 <div class="profile-wrapper">
-                    <!-- Large blurred purple glow behind -->
                     <div class="profile-glow-bg"></div>
-                    
-                    <!-- Floating Glass Card - LARGER -->
                     <div class="profile-glass-card">
                         <div class="profile-frame">
-                            <img src="2025_07_06_15_11_IMG_5104.JPG" alt="Jhon Patrick Capinuyan" class="profile-image" />
+                            <img src="Profile.PNG" alt="Jhon Patrick Capinuyan" class="profile-image" />
                         </div>
-                        <!-- Soft shadow overlay -->
                         <div class="profile-shadow"></div>
                     </div>
 
-                    <!-- Floating Skill Badges with Icons -->
                     <div class="skill-badge badge-1">
                         <i class="fab fa-html5"></i>
                         <span>HTML</span>
@@ -146,7 +138,7 @@
         <div class="stats-container">
             <div class="stat-card">
                 <i class="fas fa-code"></i>
-                <span class="stat-number" id="projectCount">10+</span>
+                <span class="stat-number" id="projectCount">6</span>
                 <span class="stat-label">Projects</span>
             </div>
             <div class="stat-card">
@@ -156,7 +148,7 @@
             </div>
             <div class="stat-card">
                 <i class="fas fa-certificate"></i>
-                <span class="stat-number" id="certCount">5+</span>
+                <span class="stat-number" id="certCount">3</span>
                 <span class="stat-label">Certificates</span>
             </div>
             <div class="stat-card">
@@ -176,7 +168,7 @@
         <div class="about-container">
             <div class="about-image">
                 <div class="about-image-frame">
-                    <img src="your-photo.jpg" alt="Jhon Patrick" />
+                    <img src="Profile.PNG" alt="Jhon Patrick" />
                 </div>
             </div>
             <div class="about-content">
@@ -254,14 +246,6 @@
                     <p>Handled on-demand delivery and courier services for individual and business clients, requiring quick decision-making, route planning, and reliable communication with customers.</p>
                 </div>
             </div>
-            <div class="exp-card">
-                <div class="exp-icon">💻</div>
-                <div class="exp-content">
-                    <h3>Freelance Web Developer</h3>
-                    <span class="exp-company">Self-Employed</span>
-                    <p>Building modern websites and web applications for clients. Specializing in responsive design, clean UI, and smooth user experiences using HTML, CSS, JavaScript, and various frameworks.</p>
-                </div>
-            </div>
         </div>
     </section>
 
@@ -326,16 +310,10 @@
                     <div class="skill-item">
                         <span class="skill-name">Laravel</span>
                         <div class="skill-bar"><div class="skill-progress" style="width:30%"></div></div>
-                        <span class="skill-percent">30%</span>
+                        <span class="skill-percent">20%</span>
                     </div>
                     <div class="skill-item">
                         <span class="skill-name">Bootstrap</span>
-                        <div class="skill-bar"><div class="skill-progress" style="width:20%"></div></div>
-                        <span class="skill-percent">20%</span>
-                    </div>
-                   
-                    <div class="skill-item">
-                        <span class="skill-name">Tailwind CSS</span>
                         <div class="skill-bar"><div class="skill-progress" style="width:20%"></div></div>
                         <span class="skill-percent">20%</span>
                     </div>
@@ -391,10 +369,27 @@
         <div class="section-header">
             <span class="section-tag">✦ Projects</span>
             <h2 class="section-title">Featured <span class="highlight">Work</span></h2>
+            <p class="section-subtitle">Hover over images to navigate through screenshots</p>
         </div>
         <div class="projects-grid">
+            
+            <!-- PROJECT 1: Portfolio Website -->
             <div class="project-card">
-                <div class="project-image"><i class="fas fa-code"></i></div>
+                <div class="project-gallery">
+                    <div class="gallery-container">
+                        <img src="Image/Projects/portfolio.png" alt="Portfolio Homepage" class="gallery-image active">
+                        <img src="Image/Projects/darkmode_portfolio.png" alt="Portfolio Dark Mode" class="gallery-image">
+                        <img src="Image/Projects/mobile_portfolio.png" alt="Portfolio Mobile View" class="gallery-image">
+                    </div>
+                    <div class="gallery-dots">
+                        <span class="dot active" data-index="0"></span>
+                        <span class="dot" data-index="1"></span>
+                        <span class="dot" data-index="2"></span>
+                    </div>
+                    <button class="gallery-btn prev"><i class="fas fa-chevron-left"></i></button>
+                    <button class="gallery-btn next"><i class="fas fa-chevron-right"></i></button>
+                    <div class="gallery-counter">1 / 3</div>
+                </div>
                 <div class="project-info">
                     <h3>Portfolio Website</h3>
                     <p>Modern, responsive portfolio with dark mode and interactive elements.</p>
@@ -402,81 +397,162 @@
                         <span>HTML</span><span>CSS</span><span>JS</span>
                     </div>
                     <div class="project-links">
-                        <a href="#" class="btn-small"><i class="fab fa-github"></i> Code</a>
-                        <a href="#" class="btn-small btn-demo"><i class="fas fa-external-link-alt"></i> Demo</a>
+                        <a href="https://github.com/Patdev101/My-Portfolio.git" class="btn-small" target="_blank"><i class="fab fa-github"></i> Code</a>
+                        <a href="#" class="btn-small btn-demo" target="_blank"><i class="fas fa-external-link-alt"></i> Demo</a>
                     </div>
                 </div>
             </div>
+
+            <!-- PROJECT 2: Library System -->
             <div class="project-card">
-                <div class="project-image"><i class="fas fa-mobile-alt"></i></div>
+                <div class="project-gallery">
+                    <div class="gallery-container">
+                        <img src="Image/Projects/libraryLogin.png" alt="Library Login" class="gallery-image active">
+                        <img src="Image/Projects/libraryUserDashboard.png" alt="Library Dashboard" class="gallery-image">
+                        <img src="Image/Projects/libraryBookManagement.png" alt="Library Book Management" class="gallery-image">
+                    </div>
+                    <div class="gallery-dots">
+                        <span class="dot active" data-index="0"></span>
+                        <span class="dot" data-index="1"></span>
+                        <span class="dot" data-index="2"></span>
+                    </div>
+                    <button class="gallery-btn prev"><i class="fas fa-chevron-left"></i></button>
+                    <button class="gallery-btn next"><i class="fas fa-chevron-right"></i></button>
+                    <div class="gallery-counter">1 / 3</div>
+                </div>
                 <div class="project-info">
-                    <h3>Weather App</h3>
-                    <p>Real-time weather with API integration and location detection.</p>
+                    <h3>Library System</h3>
+                    <p>A desktop-based Library Management System developed for Philippine Christian University (PCU) using Java.</p>
                     <div class="project-tags">
-                        <span>React</span><span>API</span><span>CSS</span>
+                        <span>Java</span><span>Java Swing</span><span>OOP</span><span>File Handling</span>
                     </div>
                     <div class="project-links">
-                        <a href="#" class="btn-small"><i class="fab fa-github"></i> Code</a>
-                        <a href="#" class="btn-small btn-demo"><i class="fas fa-external-link-alt"></i> Demo</a>
+                        <a href="https://github.com/Patdev101/Library-System.git" class="btn-small" target="_blank"><i class="fab fa-github"></i> Code</a>
+                        <a href="#" class="btn-small btn-demo" target="_blank"><i class="fas fa-external-link-alt"></i> Demo</a>
                     </div>
                 </div>
             </div>
+
+            <!-- PROJECT 3: Photo Journal Calendar -->
             <div class="project-card">
-                <div class="project-image"><i class="fas fa-shopping-cart"></i></div>
+                <div class="project-gallery">
+                    <div class="gallery-container">
+                        <img src="Image/Projects/PhotoCalendarView.png" alt="Calendar View" class="gallery-image active">
+                        <img src="Image/Projects/PhotoCalendarUpload.png" alt="Photo Upload" class="gallery-image">
+                        <img src="Image/Projects/PhotoCalendar.png" alt="Journal Entry" class="gallery-image">
+                    </div>
+                    <div class="gallery-dots">
+                        <span class="dot active" data-index="0"></span>
+                        <span class="dot" data-index="1"></span>
+                        <span class="dot" data-index="2"></span>
+                    </div>
+                    <button class="gallery-btn prev"><i class="fas fa-chevron-left"></i></button>
+                    <button class="gallery-btn next"><i class="fas fa-chevron-right"></i></button>
+                    <div class="gallery-counter">1 / 3</div>
+                </div>
                 <div class="project-info">
-                    <h3>E-Commerce Platform</h3>
-                    <p>Full-featured e-commerce with cart and payment integration.</p>
+                    <h3>Photo-Journal-Calendar</h3>
+                    <p>A photo journal calendar app built with HTML, CSS, and Vanilla JS.</p>
                     <div class="project-tags">
-                        <span>PHP</span><span>Laravel</span><span>MySQL</span>
+                        <span>HTML</span><span>CSS</span><span>Vanilla JS</span>
                     </div>
                     <div class="project-links">
-                        <a href="#" class="btn-small"><i class="fab fa-github"></i> Code</a>
-                        <a href="#" class="btn-small btn-demo"><i class="fas fa-external-link-alt"></i> Demo</a>
+                        <a href="https://github.com/Patdev101/Photo-Journal-Calendar-Project.git" class="btn-small" target="_blank"><i class="fab fa-github"></i> Code</a>
+                        <a href="#" class="btn-small btn-demo" target="_blank"><i class="fas fa-external-link-alt"></i> Demo</a>
                     </div>
                 </div>
             </div>
+
+            <!-- PROJECT 4: FLIPG! -->
             <div class="project-card">
-                <div class="project-image"><i class="fas fa-gamepad"></i></div>
+                <div class="project-gallery">
+                    <div class="gallery-container">
+                        <img src="Image/Projects/FlipG!.png" alt="FlipG Game Screen" class="gallery-image active">
+                        <img src="Image/Projects/FlipG! Card Flip.png" alt="FlipG Card Flip" class="gallery-image">
+                        <img src="Image/Projects/FlipG! Win.png" alt="FlipG Win Screen" class="gallery-image">
+                    </div>
+                    <div class="gallery-dots">
+                        <span class="dot active" data-index="0"></span>
+                        <span class="dot" data-index="1"></span>
+                        <span class="dot" data-index="2"></span>
+                    </div>
+                    <button class="gallery-btn prev"><i class="fas fa-chevron-left"></i></button>
+                    <button class="gallery-btn next"><i class="fas fa-chevron-right"></i></button>
+                    <div class="gallery-counter">1 / 3</div>
+                </div>
                 <div class="project-info">
-                    <h3>Game Hub</h3>
-                    <p>Collection of mini-games with JavaScript and Canvas API.</p>
+                    <h3>FLIPG!</h3>
+                    <p>Collection of cards flipping and matching them together a mobile mini-games with Java.</p>
                     <div class="project-tags">
-                        <span>JS</span><span>Canvas</span><span>HTML</span>
+                        <span>Java</span><span>Android Studio</span>
                     </div>
                     <div class="project-links">
-                        <a href="#" class="btn-small"><i class="fab fa-github"></i> Code</a>
-                        <a href="#" class="btn-small btn-demo"><i class="fas fa-external-link-alt"></i> Demo</a>
+                        <a href="https://github.com/Patdev101/FlipG.git" class="btn-small" target="_blank"><i class="fab fa-github"></i> Code</a>
+                        <a href="#" class="btn-small btn-demo" target="_blank"><i class="fas fa-external-link-alt"></i> Demo</a>
                     </div>
                 </div>
             </div>
+
+            <!-- PROJECT 5: Cashout -->
             <div class="project-card">
-                <div class="project-image"><i class="fas fa-blog"></i></div>
+                <div class="project-gallery">
+                    <div class="gallery-container">
+                        <img src="Image/Projects/CashoutLogin.png" alt="Cashout Login" class="gallery-image active">
+                        <img src="Image/Projects/CashoutDashboard.png" alt="Cashout Dashboard" class="gallery-image">
+                        <img src="Image/Projects/CashoutTransaction.png" alt="Cashout Transactions" class="gallery-image">
+                    </div>
+                    <div class="gallery-dots">
+                        <span class="dot active" data-index="0"></span>
+                        <span class="dot" data-index="1"></span>
+                        <span class="dot" data-index="2"></span>
+                    </div>
+                    <button class="gallery-btn prev"><i class="fas fa-chevron-left"></i></button>
+                    <button class="gallery-btn next"><i class="fas fa-chevron-right"></i></button>
+                    <div class="gallery-counter">1 / 3</div>
+                </div>
                 <div class="project-info">
-                    <h3>Tech Blog</h3>
-                    <p>Blog platform with markdown, comments, and user authentication.</p>
+                    <h3>Cashout</h3>
+                    <p>CASHOUT is a next-generation digital wallet built for the way you actually live.</p>
                     <div class="project-tags">
-                        <span>PHP</span><span>MySQL</span><span>CSS</span>
+                        <span>Java</span><span>Android Studio</span><span>Mobile Development</span>
                     </div>
                     <div class="project-links">
-                        <a href="#" class="btn-small"><i class="fab fa-github"></i> Code</a>
-                        <a href="#" class="btn-small btn-demo"><i class="fas fa-external-link-alt"></i> Demo</a>
+                        <a href="https://github.com/Patdev101/CashOut.git" class="btn-small" target="_blank"><i class="fab fa-github"></i> Code</a>
+                        <a href="#" class="btn-small btn-demo" target="_blank"><i class="fas fa-external-link-alt"></i> Demo</a>
                     </div>
                 </div>
             </div>
+
+            <!-- PROJECT 6: CiviReport -->
             <div class="project-card">
-                <div class="project-image"><i class="fas fa-palette"></i></div>
+                <div class="project-gallery">
+                    <div class="gallery-container">
+                        <img src="Image/Projects/CiviReport.png" alt="CiviReport Home" class="gallery-image active">
+                        <img src="Image/Projects/Civireport Report.png" alt="CiviReport Report Submission" class="gallery-image">
+                        <img src="Image/Projects/Civireport Tracking.png" alt="CiviReport Tracking" class="gallery-image">
+                    </div>
+                    <div class="gallery-dots">
+                        <span class="dot active" data-index="0"></span>
+                        <span class="dot" data-index="1"></span>
+                        <span class="dot" data-index="2"></span>
+                    </div>
+                    <button class="gallery-btn prev"><i class="fas fa-chevron-left"></i></button>
+                    <button class="gallery-btn next"><i class="fas fa-chevron-right"></i></button>
+                    <div class="gallery-counter">1 / 3</div>
+                </div>
                 <div class="project-info">
-                    <h3>Design System</h3>
-                    <p>Modular design system with reusable components.</p>
+                    <h3>CiviReport</h3>
+                    <p>CiviReport is a digital civic engagement platform designed to bridge the gap between residents and local officials.</p>
                     <div class="project-tags">
-                        <span>Figma</span><span>CSS</span><span>React</span>
+                        <span>Figma</span><span>CSS</span><span>Java</span><span>Android Studio</span><span>XML</span><span>REST API</span><span>MySQL</span><span>Laravel</span>
                     </div>
                     <div class="project-links">
-                        <a href="#" class="btn-small"><i class="fab fa-github"></i> Code</a>
-                        <a href="#" class="btn-small btn-demo"><i class="fas fa-external-link-alt"></i> Demo</a>
+                        <a href="https://github.com/Patdev101/civireport.git" class="btn-small" target="_blank"><i class="fab fa-github"></i> Code</a>
+                        <a href="#" class="btn-small btn-demo" target="_blank"><i class="fas fa-external-link-alt"></i> Demo</a>
                     </div>
                 </div>
             </div>
+
         </div>
     </section>
 
@@ -487,44 +563,45 @@
             <h2 class="section-title">My <span class="highlight">Certificates</span></h2>
         </div>
         <div class="certificates-grid">
+            
+            <!-- Certificate 1: DevOps -->
             <div class="cert-card">
                 <div class="cert-icon"><i class="fas fa-certificate"></i></div>
-                <h3>Web Development</h3>
-                <p>FreeCodeCamp</p>
-                <a href="#" class="btn-small">View →</a>
+                <h3>DevOps</h3>
+                <p>PCU MANILA</p>
+                <a href="#" class="btn-small view-cert" data-cert="devops">View →</a>
             </div>
+            
+            <!-- Certificate 2: Freelancing in Tech -->
             <div class="cert-card">
                 <div class="cert-icon"><i class="fas fa-certificate"></i></div>
-                <h3>JavaScript</h3>
-                <p>Codecademy</p>
-                <a href="#" class="btn-small">View →</a>
+                <h3>Freelancing in Tech</h3>
+                <p>PCU MANILA</p>
+                <a href="#" class="btn-small view-cert" data-cert="freelancing">View →</a>
             </div>
+            
+            <!-- Certificate 3: Web3 Technology -->
             <div class="cert-card">
                 <div class="cert-icon"><i class="fas fa-certificate"></i></div>
-                <h3>Responsive Design</h3>
-                <p>FreeCodeCamp</p>
-                <a href="#" class="btn-small">View →</a>
+                <h3>Web3 Technology</h3>
+                <p>PCU MANILA</p>
+                <a href="#" class="btn-small view-cert" data-cert="web3">View →</a>
             </div>
-            <div class="cert-card">
-                <div class="cert-icon"><i class="fas fa-certificate"></i></div>
-                <h3>UI/UX Design</h3>
-                <p>Google</p>
-                <a href="#" class="btn-small">View →</a>
-            </div>
-            <div class="cert-card">
-                <div class="cert-icon"><i class="fas fa-certificate"></i></div>
-                <h3>Git & GitHub</h3>
-                <p>GitHub</p>
-                <a href="#" class="btn-small">View →</a>
-            </div>
-            <div class="cert-card">
-                <div class="cert-icon"><i class="fas fa-certificate"></i></div>
-                <h3>PHP & MySQL</h3>
-                <p>Coursera</p>
-                <a href="#" class="btn-small">View →</a>
-            </div>
+            
         </div>
     </section>
+
+    <!-- ===== CERTIFICATE MODAL ===== -->
+    <div class="cert-modal" id="certModal">
+        <div class="cert-modal-content">
+            <button class="cert-modal-close" id="certModalClose">✕</button>
+            <img id="certModalImage" src="" alt="Certificate" />
+            <div class="cert-modal-info">
+                <h3 id="certModalTitle">Certificate</h3>
+                <p id="certModalIssuer">Issuer</p>
+            </div>
+        </div>
+    </div>
 
     <!-- ===== CONTACT ===== -->
     <section id="contact" class="section contact-section">
@@ -533,7 +610,7 @@
             <h2 class="section-title">Get In <span class="highlight">Touch</span></h2>
         </div>
         <div class="contact-container">
-            <form class="contact-form">
+            <form class="contact-form" onsubmit="return false;">
                 <div class="form-group">
                     <input type="text" placeholder="Your Name" required />
                 </div>
@@ -622,6 +699,8 @@
         </div>
     </footer>
 
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
     <script src="myportfolio.js"></script>
+    
 </body>
 </html>
