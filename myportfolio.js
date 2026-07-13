@@ -262,9 +262,9 @@ document.querySelectorAll('.view-cert').forEach(btn => {
         e.preventDefault();
         const certKey = btn.dataset.cert;
         
-        // IMPORTANT: Path is image/Cert/ (not assets/images/certificates/)
+        // IMPORTANT: Path is Image/Cert/ (not assets/images/certificates/)
         const imageFile = certImageMap[certKey] || 'default.jpg';
-        const imagePath = `image/Cert/${imageFile}`;
+        const imagePath = `Image/Cert/${imageFile}`;
         
         console.log('Loading certificate:', imagePath); // Debug
         
